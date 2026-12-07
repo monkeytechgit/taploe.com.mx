@@ -355,6 +355,7 @@
       color: selectedValue('color'),
       reviewLink,
       reviewLinks: parseReviewLinks(reviewLink),
+      linkPending: Boolean(reviewLinkInput) && parseReviewLinks(reviewLink).length === 0,
       logo: logoPayload(),
       imageUrl: mainImage?.dataset.galleryImage || '',
       productUrl: window.location.href,

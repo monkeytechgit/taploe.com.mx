@@ -140,7 +140,9 @@
     const links = (item.reviewLinks || []).filter(Boolean);
     const logo = item.logo?.name ? `<span>${copy.logo}: ${item.logo.name}</span>` : '';
     const packageText = item.package ? `<span>${copy.package}: ${item.package}</span>` : '';
-    const linksText = links.length ? `<span>${copy.links}: ${links.join(', ')}</span>` : '';
+    const linksText = links.length
+      ? `<span>${copy.links}: ${links.join(', ')}</span>`
+      : (item.linkPending ? `<span>${copy.links}: lo envías después de tu compra</span>` : '');
     const design = item.design && item.design !== 'profile' ? `<span>${copy.design}: ${item.design}</span>` : '';
     const minQuantity = item.packageKey ? Number(item.packageQuantity || item.quantity || 1) : 1;
     const canDecrease = Number(item.quantity || 1) > minQuantity;
