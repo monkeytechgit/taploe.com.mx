@@ -218,7 +218,7 @@
               <div class="cart-summary__row"><span>${copy.shipping}</span><strong>${shippingMarkup()}</strong></div>
               <div class="cart-summary__total"><span>${copy.total}</span><strong data-cart-total>${money(0)}</strong></div>
               <button class="product-submit" type="button" data-cart-checkout>${copy.buy}</button>
-              <a class="cart-drawer__continue" href="index.html">${copy.continue}</a>
+              <a class="cart-drawer__continue" href="./">${copy.continue}</a>
               <p class="product-form__status" role="status" aria-live="polite" data-cart-status></p>
               <p class="cart-summary__note">${copy.secure}</p>
             </aside>
